@@ -11,7 +11,7 @@ interface InterestRate_MicroLoans {
 	event ForecastSuccess(uint256 _result, bool _forecastSuccess);
 
 
-	function setNewEconomicBaseRateForecast();
+	function setNewEconomicBaseRateForecast(uint256 _anticipatedResult, uint256 _anticipatedPointChange);
 	function setNewInterestRate(uint256 _newRate, uint256 _oldRate, uint256 _rateChange);
 	function changeInterestRate(uint256 _newRate, uint256 _oldRate, uint256 _rateChange);
 
